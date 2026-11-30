@@ -22,6 +22,9 @@ data/amass/*.pkl
 data/amassx
 data/omomo_correct_v2
 data/omomo_correct_v2_contact_retarget_arms_v3
+data/behave
+data/kimodo_gen
+data/behave_proto
 .claude/*
 !.claude/commands/
 .cursor/
